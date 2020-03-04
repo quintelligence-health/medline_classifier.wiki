@@ -7,6 +7,10 @@ The MeSH Classifier is a tool developed by Quintelligence to classify free text 
 
 MIDAS MeSH Classifier Demo
 
-[![MIDAS MeSH Classifier Demo](https://i9.ytimg.com/vi/8cbNI46zbXs/mq3.jpg?sqp=CIn-_fIF&rs=AOn4CLARzQKpaBZR10lnvEq2V5lye_DD4A)](https://youtu.be/8cbNI46zbXs)
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/8cbNI46zbXs/0.jpg)](http://www.youtube.com/watch?v=8cbNI46zbXs)
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=8cbNI46zbXs
+" target="_blank"><img src="http://img.youtube.com/vi/8cbNI46zbXs/0.jpg" 
+alt="MIDAS MeSH Classifier Demo" width="240" height="180" border="10" /></a>
 
 
