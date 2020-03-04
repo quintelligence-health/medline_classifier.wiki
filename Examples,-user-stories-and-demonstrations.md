@@ -9,5 +9,6 @@ The MeSH Classifier is a tool developed by Quintelligence to classify free text 
 
 [![MIDAS MeSH Classifier Demo](http://img.youtube.com/vi/8cbNI46zbXs/0.jpg)](http://www.youtube.com/watch?v=8cbNI46zbXs)
 
+Back to the [MeSH Classifier Documentation](https://github.com/quintelligence-health/medline_classifier/wiki)
 
 
